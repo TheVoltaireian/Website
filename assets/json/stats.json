@@ -11,11 +11,11 @@
         "cirrussearch-article-words": 93214
     },
     "forsaken": {
-        "pages": 26314,
+        "pages": 26329,
         "articles": 1642,
-        "edits": 99834,
-        "images": 20707,
-        "users": 15635,
+        "edits": 99902,
+        "images": 20721,
+        "users": 15646,
         "activeusers": 149,
         "admins": 11,
         "jobs": 0,
@@ -24,10 +24,10 @@
     "gbp": {
         "pages": 11987,
         "articles": 305,
-        "edits": 38770,
+        "edits": 38785,
         "images": 10855,
-        "users": 6623,
-        "activeusers": 15,
+        "users": 6625,
+        "activeusers": 17,
         "admins": 9,
         "jobs": 0
     }
