@@ -1,32 +1,32 @@
 {
     "zvh": {
-        "pages": 1844,
-        "articles": 152,
-        "edits": 13856,
+        "pages": 1845,
+        "articles": 153,
+        "edits": 13858,
         "images": 1155,
         "users": 78,
         "activeusers": 3,
         "admins": 2,
         "jobs": 0,
-        "cirrussearch-article-words": 93214
+        "cirrussearch-article-words": 93408
     },
     "forsaken": {
-        "pages": 28914,
+        "pages": 28922,
         "articles": 1726,
-        "edits": 108511,
-        "images": 23098,
-        "users": 16526,
+        "edits": 108554,
+        "images": 23103,
+        "users": 16535,
         "activeusers": 139,
         "admins": 11,
         "jobs": 0,
-        "cirrussearch-article-words": 259316
+        "cirrussearch-article-words": 260043
     },
     "gbp": {
         "pages": 12441,
         "articles": 313,
-        "edits": 40673,
+        "edits": 40682,
         "images": 11287,
-        "users": 6859,
+        "users": 6862,
         "activeusers": 28,
         "admins": 13,
         "jobs": 0
