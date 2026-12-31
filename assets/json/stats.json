@@ -13,20 +13,20 @@
     "forsaken": {
         "pages": 29597,
         "articles": 1747,
-        "edits": 111543,
+        "edits": 111591,
         "images": 23680,
-        "users": 16809,
+        "users": 16818,
         "activeusers": 151,
         "admins": 11,
         "jobs": 0,
-        "cirrussearch-article-words": 262562
+        "cirrussearch-article-words": 264896
     },
     "gbp": {
         "pages": 12512,
         "articles": 301,
-        "edits": 40973,
+        "edits": 40977,
         "images": 11351,
-        "users": 6929,
+        "users": 6931,
         "activeusers": 28,
         "admins": 13,
         "jobs": 0
