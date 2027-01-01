@@ -5,28 +5,28 @@
         "edits": 13858,
         "images": 1155,
         "users": 80,
-        "activeusers": 2,
+        "activeusers": 1,
         "admins": 2,
         "jobs": 0,
         "cirrussearch-article-words": 93408
     },
     "forsaken": {
-        "pages": 29673,
+        "pages": 29690,
         "articles": 1748,
-        "edits": 112041,
-        "images": 23754,
-        "users": 16847,
+        "edits": 112124,
+        "images": 23769,
+        "users": 16860,
         "activeusers": 155,
         "admins": 11,
         "jobs": 0,
-        "cirrussearch-article-words": 264896
+        "cirrussearch-article-words": 265884
     },
     "gbp": {
-        "pages": 12512,
+        "pages": 12514,
         "articles": 301,
-        "edits": 41023,
-        "images": 11351,
-        "users": 6937,
+        "edits": 41031,
+        "images": 11353,
+        "users": 6942,
         "activeusers": 28,
         "admins": 13,
         "jobs": 0
